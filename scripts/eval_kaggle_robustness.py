@@ -75,7 +75,7 @@ def stop(p):
 
 def main():
     os.makedirs(f"{OUT}/data", exist_ok=True)
-    sh(f"git clone -q -b {BRANCH} https://github.com/CyberRik/desi-agent {WORK}")
+    sh(f"git clone -q -b {BRANCH} https://github.com/Nah-I-d-hack/desi-agent {WORK}")
     os.chdir(WORK)
     sh('pip install -q "vllm>=0.8" openai auditkit >/dev/null')
     sh("pip install -q --ignore-requires-python -e . >/dev/null")

@@ -42,7 +42,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-GITHUB = "CyberRik/desi-agent"
+GITHUB = "Nah-I-d-hack/desi-agent"
 DATASET = "ToolW/desi-agent-eval-traces"
 BASE = "CohereLabs/tiny-aya-global"
 IMAGE = "vllm/vllm-openai:v0.33.0"  # vLLM release current when the Kaggle runs did `pip install "vllm>=0.8"`

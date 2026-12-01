@@ -23,7 +23,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-GITHUB = "CyberRik/desi-agent"
+GITHUB = "Nah-I-d-hack/desi-agent"
 LOGS = "ToolW/desi-agent-training-logs"
 BASE = "CohereLabs/tiny-aya-global"
 IMAGE = "vllm/vllm-openai:v0.33.0"

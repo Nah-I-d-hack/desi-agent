@@ -89,7 +89,7 @@ def run_eval(tag, model, port, extra_args="", limit=None):
 def main():
     os.makedirs(f"{OUT}/results", exist_ok=True)
     sh("nvidia-smi --query-gpu=name,memory.total --format=csv")
-    sh(f"git clone -q -b {BRANCH} https://github.com/CyberRik/desi-agent {WORK}")
+    sh(f"git clone -q -b {BRANCH} https://github.com/Nah-I-d-hack/desi-agent {WORK}")
     os.chdir(WORK)
     sh('pip install -q "vllm>=0.8" openai auditkit peft >/dev/null')
     sh("pip install -q --ignore-requires-python -e . >/dev/null")

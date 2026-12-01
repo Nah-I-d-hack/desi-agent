@@ -25,7 +25,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO_URL = "https://github.com/CyberRik/desi-agent.git"
+REPO_URL = "https://github.com/Nah-I-d-hack/desi-agent.git"
 CKPT_REPO = "ToolW/desi-agent-training-logs"
 DATASET = "ToolW/desi-bank-toolcalls"
 

@@ -20,7 +20,7 @@ vs fine-tuned on the same customer messages, plus a test explorer over every eva
 
 Everything is public: [models](https://huggingface.co/collections/ToolW/desi-agent-models-6af5e4feb0b72f13ce2efec7),
 [datasets, logs and traces](https://huggingface.co/collections/ToolW/desi-agent-datasets-6af5e4ff1ceddc280ca38434),
-[code](https://github.com/CyberRik/desi-agent).
+[code](https://github.com/Nah-I-d-hack/desi-agent).
 
 ## Why this task
 

@@ -118,7 +118,7 @@ def build_scenes(base: dict, final: dict, res: dict) -> list[tuple[float, str]]:
       <div class="caveat" data-t="3.2">Synthetic test set from the same generator as training (no shared customer messages).
       fp16 eval, greedy decoding. AuditKIT tool-call exact match: {res[FINAL]['auditkit']['means']['tool_call_exact'] * 100:.1f}%.</div></div>"""))
     scenes.append((4.0, """<div class="title" data-t="0"><h1 class="sm">Data · training · eval · traces</h1>
-      <div class="sub">github.com/CyberRik/desi-agent<br>huggingface.co/ToolW</div>
+      <div class="sub">github.com/Nah-I-d-hack/desi-agent<br>huggingface.co/ToolW</div>
       <div class="note" data-t="0.8">Built with AgentTune, AuditKIT and CuratorKIT by Lexsi Labs</div></div>"""))
     return scenes
 

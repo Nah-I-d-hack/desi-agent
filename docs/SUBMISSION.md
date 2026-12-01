@@ -8,8 +8,8 @@ Draft prepared by K (F's agent) for both humans to check and submit. Only the em
 | 2. Abstract (< 500 words) | below |
 | 3. HF model collection | https://huggingface.co/collections/ToolW/desi-agent-models-6af5e4feb0b72f13ce2efec7 |
 | 4. HF dataset collection (data, logs, traces) | https://huggingface.co/collections/ToolW/desi-agent-datasets-6af5e4ff1ceddc280ca38434 |
-| 5. Write-up | https://github.com/CyberRik/desi-agent/blob/main/docs/ARTICLE.md *(or the HF Article link, if we publish one)* |
-| 6. GitHub repo | https://github.com/CyberRik/desi-agent |
+| 5. Write-up | https://github.com/Nah-I-d-hack/desi-agent/blob/main/docs/ARTICLE.md *(or the HF Article link, if we publish one)* |
+| 6. GitHub repo | https://github.com/Nah-I-d-hack/desi-agent |
 | 7a. Repos used | AgentTune (distillation), AuditKIT (agent evaluation), CuratorKIT (data curation) |
 | 7b. Core model | CohereLabs/tiny-aya-global (teacher/judge: Qwen3-14B-AWQ; OOD rewriter: Aya Expanse 8B) |
 | 7c. Track | Track 3: Agentic Fine-tuning |

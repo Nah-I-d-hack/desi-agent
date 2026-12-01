@@ -24,7 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-GITHUB = "CyberRik/desi-agent"
+GITHUB = "Nah-I-d-hack/desi-agent"
 BASE = "CohereLabs/tiny-aya-global"
 START = "ToolW/desi-agent-tinyaya-rft2-lora"
 LOGS = "ToolW/desi-agent-training-logs"
