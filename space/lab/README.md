@@ -31,5 +31,5 @@ A static page (no model, no server) that replays our **real evaluation traces** 
 Nothing is regenerated: what you see is exactly what was scored (fp16 eval, greedy decoding, mock bank).
 Add `?record` to the URL for a chrome-free view (used to record the demo video), and `?speed=1.5` to change pacing.
 
-Code: https://github.com/CyberRik/desi-agent (`space/lab/`). To type your own prompts, run the local demo
+Code: https://github.com/Nah-I-d-hack/desi-agent (`space/lab/`). To type your own prompts, run the local demo
 (`space/app.py`, see the repo README).

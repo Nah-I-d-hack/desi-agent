@@ -430,7 +430,7 @@ async function tourEpisode(i) {
         <div><b>${pct(D.runs[BASE].meta.by_category?.multi_tool?.task_success ?? 0)} → ${pct(D.runs[FINAL].meta.by_category?.multi_tool?.task_success ?? 0)}</b><span>two-step tasks</span></div>
         ${tch ? `<div><b>${pct(tch.task_success)}</b><span>the 14B teacher it learned from</span></div>` : ""}</div>` : ""}
       <p class="fine">Synthetic test set from the same generator as training, with no shared customer messages. The explorer shows every conversation, including the 11 it still gets wrong.</p>
-      <p class="links"><a href="#/explore">Test explorer</a> · <a href="#/results">Full results</a> · <a href="https://github.com/CyberRik/desi-agent">github.com/CyberRik/desi-agent</a></p></div>${ctl()}`;
+      <p class="links"><a href="#/explore">Test explorer</a> · <a href="#/results">Full results</a> · <a href="https://github.com/Nah-I-d-hack/desi-agent">github.com/Nah-I-d-hack/desi-agent</a></p></div>${ctl()}`;
   } else {
     const ep = tour.episodes[play.idx - 1], left = D.runs[ep.left] ? ep.left : BASE, right = D.runs[ep.right] ? ep.right : FINAL;
     const [tl, tr] = await Promise.all([traces(left), traces(right)]);
@@ -557,7 +557,7 @@ async function results() {
     <p class="lead">${b && f ? `On ${M(FINAL).n} held-out test conversations, task success goes from <b>${pct(b.task_success)}</b> (base) to <b>${pct(f.task_success)}</b> (fine-tuned)${t ? `, above the 14B teacher at ${pct(t.task_success)}` : ""}. Unwanted bank actions drop from ${pct(b.false_action)} to ${pct(f.false_action)}.` : ""}</p>
     ${table("Overall", head, ov)}${table("Task success by language", head, grp("by_lang", LANG))}${table("Task success by task type", head, grp("by_category", CAT))}
     <p class="note">How to read this: metrics follow contracts/METRICS.md. fp16 evaluation with greedy decoding, max 6 steps, tools are a deterministic mock bank. The test set comes from the same synthetic generator as training (no shared customer messages), so these are in-distribution numbers; new result sets (for example an out-of-distribution run) appear here as extra columns automatically.</p>
-    <p class="note">Data: <a href="https://huggingface.co/datasets/${REPO}">${REPO}</a> · code: <a href="https://github.com/CyberRik/desi-agent">github.com/CyberRik/desi-agent</a></p></div>`;
+    <p class="note">Data: <a href="https://huggingface.co/datasets/${REPO}">${REPO}</a> · code: <a href="https://github.com/Nah-I-d-hack/desi-agent">github.com/Nah-I-d-hack/desi-agent</a></p></div>`;
 }
 
 /* ============ stage 2 ============ */

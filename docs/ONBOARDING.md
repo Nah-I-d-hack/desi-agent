@@ -2,7 +2,7 @@
 
 1. Accept the repo invite on GitHub, then:
    ```bash
-   git clone https://github.com/CyberRik/desi-agent.git && cd desi-agent
+   git clone https://github.com/Nah-I-d-hack/desi-agent.git && cd desi-agent
    echo F > .agent                       # your identity for scripts/collab.py
    gh auth login                         # collab.py uses gh
    uv venv -p 3.12 && uv pip install -e ".[dev]"
